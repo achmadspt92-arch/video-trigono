@@ -1,0 +1,6 @@
+{
+  "name": "TrigonoStudio",
+  "description": "Paket video pembelajaran interaktif, naskah storyboard, prompt generator video, dan bank soal Trigonometri Kelas 10 Kurikulum Merdeka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

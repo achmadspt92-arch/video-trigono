@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">TrigonoStudio</string>
+    <string name="tab_video">Video Ajar</string>
+    <string name="tab_script">Naskah &amp; Prompt</string>
+    <string name="tab_quiz">Bank Soal</string>
+    <string name="teacher_avatar_desc">Foto Guru Matematika Narator Utama</string>
+</resources>
